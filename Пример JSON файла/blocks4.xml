@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Blocks>
+  <Circle>
+    <Name>Елена</Name>
+    <Type>Circle</Type>
+    <X>100</X>
+    <Y>100</Y>
+    <State>Active</State>
+  </Circle>
+  <Rhombus>
+    <Name>Вика</Name>
+    <Type>Rhombus</Type>
+    <X>200</X>
+    <Y>200</Y>
+    <State>Active</State>
+  </Rhombus>
+  <Square>
+    <Name>София</Name>
+    <Type>Square</Type>
+    <X>300</X>
+    <Y>300</Y>
+    <State>Active</State>
+  </Square>
+  <Circle>
+    <Name>Полина</Name>
+    <Type>Circle</Type>
+    <X>200</X>
+    <Y>100</Y>
+    <State>Active</State>
+  </Circle>
+</Blocks>
