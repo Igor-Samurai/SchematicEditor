@@ -1,0 +1,392 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\blockfactoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\blockfactoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\schematiceditor\\blockfactoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\blockfactoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\domain\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\domain\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\domain\\rhombus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\domain\\rhombus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\domain\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\domain\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\drawningcontrols\\maindrawningcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:2:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\drawningcontrols\\maindrawningcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\xml\\jobwithexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\xml\\jobwithexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\domain\\block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\domain\\block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\enums\\typeblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\enums\\typeblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\enums\\stateblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\enums\\stateblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\factories\\blockfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\factories\\blockfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\converters\\directorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\converters\\directorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\converters\\allconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\converters\\allconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\blockfactoryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\blockfactoryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\validate\\directorvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\validate\\directorvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:1:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\drawningcontrols\\maindrawningcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:1:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\drawningcontrols\\maindrawningcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\validate\\allvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\validate\\allvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|c:\\users\\user\\desktop\\\u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\schematiceditor\\schematiceditor\\schematiceditor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{8479FDE3-E6A0-81E9-1C85-6480B6F4426B}|SchematicEditor\\SchematicEditor.csproj|solutionrelative:schematiceditor\\schematiceditor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\MainForm.Designer.cs",
+              "RelativeToolTip": "SchematicEditor\\MainForm.Designer.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAowEgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T00:12:34.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Domain\\Circle.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\Domain\\Circle.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Domain\\Circle.cs",
+              "RelativeToolTip": "SchematicEditor\\Domain\\Circle.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T11:51:00.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Square.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Domain\\Square.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\Domain\\Square.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Domain\\Square.cs",
+              "RelativeToolTip": "SchematicEditor\\Domain\\Square.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T11:51:00.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\MainForm.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\MainForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SchematicEditor\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T12:37:30.543Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\MainForm.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\MainForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\MainForm.cs",
+              "RelativeToolTip": "SchematicEditor\\MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T15:05:02.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BlockFactoryForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\BlockFactoryForm.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\BlockFactoryForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\BlockFactoryForm.cs",
+              "RelativeToolTip": "SchematicEditor\\BlockFactoryForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T15:44:32.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Rhombus.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Domain\\Rhombus.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\Domain\\Rhombus.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Domain\\Rhombus.cs",
+              "RelativeToolTip": "SchematicEditor\\Domain\\Rhombus.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwC8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T12:25:27.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "JobWithExcel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\XML\\JobWithExcel.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\XML\\JobWithExcel.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\XML\\JobWithExcel.cs",
+              "RelativeToolTip": "SchematicEditor\\XML\\JobWithExcel.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAjwCUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T18:59:42.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BlockFactoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\BlockFactoryForm.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\BlockFactoryForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\BlockFactoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SchematicEditor\\BlockFactoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T15:39:00.551Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TypeBlock.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Enums\\TypeBlock.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\Enums\\TypeBlock.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Enums\\TypeBlock.cs",
+              "RelativeToolTip": "SchematicEditor\\Enums\\TypeBlock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T16:13:02.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Program.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Program.cs",
+              "RelativeToolTip": "SchematicEditor\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T11:51:00.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainDrawningControl.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\DrawningControls\\MainDrawningControl.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\DrawningControls\\MainDrawningControl.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\DrawningControls\\MainDrawningControl.cs",
+              "RelativeToolTip": "SchematicEditor\\DrawningControls\\MainDrawningControl.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAawDIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T17:33:14.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Block.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Domain\\Block.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\Domain\\Block.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Domain\\Block.cs",
+              "RelativeToolTip": "SchematicEditor\\Domain\\Block.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T11:51:00.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StateBlock.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Enums\\StateBlock.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\Enums\\StateBlock.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Enums\\StateBlock.cs",
+              "RelativeToolTip": "SchematicEditor\\Enums\\StateBlock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T12:30:54.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BlockFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Factories\\BlockFactory.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\Factories\\BlockFactory.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Factories\\BlockFactory.cs",
+              "RelativeToolTip": "SchematicEditor\\Factories\\BlockFactory.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwDYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T17:22:38.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DirectorConverter.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Converters\\DirectorConverter.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\Converters\\DirectorConverter.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Converters\\DirectorConverter.cs",
+              "RelativeToolTip": "SchematicEditor\\Converters\\DirectorConverter.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAIA2wBAAAADsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T15:48:43.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AllConverters.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Converters\\AllConverters.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\Converters\\AllConverters.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Converters\\AllConverters.cs",
+              "RelativeToolTip": "SchematicEditor\\Converters\\AllConverters.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAjwCUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T16:35:17.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BlockFactoryForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\BlockFactoryForm.Designer.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\BlockFactoryForm.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\BlockFactoryForm.Designer.cs",
+              "RelativeToolTip": "SchematicEditor\\BlockFactoryForm.Designer.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAArwJsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T16:09:34.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DirectorValidation.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Validate\\DirectorValidation.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\Validate\\DirectorValidation.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Validate\\DirectorValidation.cs",
+              "RelativeToolTip": "SchematicEditor\\Validate\\DirectorValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T21:12:31.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AllValidation.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Validate\\AllValidation.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\Validate\\AllValidation.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\Validate\\AllValidation.cs",
+              "RelativeToolTip": "SchematicEditor\\Validate\\AllValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T17:33:54.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainDrawningControl.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\DrawningControls\\MainDrawningControl.cs",
+              "RelativeDocumentMoniker": "SchematicEditor\\DrawningControls\\MainDrawningControl.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\DrawningControls\\MainDrawningControl.cs",
+              "RelativeToolTip": "SchematicEditor\\DrawningControls\\MainDrawningControl.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T14:54:14.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SchematicEditor.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\SchematicEditor.csproj",
+              "RelativeDocumentMoniker": "SchematicEditor\\SchematicEditor.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0422\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u0435\\SchematicEditor\\SchematicEditor\\SchematicEditor.csproj",
+              "RelativeToolTip": "SchematicEditor\\SchematicEditor.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-03T11:50:59.289Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

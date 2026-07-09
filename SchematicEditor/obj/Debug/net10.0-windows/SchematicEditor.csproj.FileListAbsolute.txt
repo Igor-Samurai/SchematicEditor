@@ -1,0 +1,17 @@
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\obj\Debug\net10.0-windows\SchematicEditor.BlockFactoryForm.resources
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\obj\Debug\net10.0-windows\SchematicEditor.MainForm.resources
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\obj\Debug\net10.0-windows\SchematicEditor.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\obj\Debug\net10.0-windows\SchematicEditor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\obj\Debug\net10.0-windows\SchematicEditor.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\obj\Debug\net10.0-windows\SchematicEditor.AssemblyInfo.cs
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\obj\Debug\net10.0-windows\SchematicEditor.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\bin\Debug\net10.0-windows\SchematicEditor.exe
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\bin\Debug\net10.0-windows\SchematicEditor.deps.json
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\bin\Debug\net10.0-windows\SchematicEditor.runtimeconfig.json
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\bin\Debug\net10.0-windows\SchematicEditor.dll
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\bin\Debug\net10.0-windows\SchematicEditor.pdb
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\obj\Debug\net10.0-windows\SchematicEditor.dll
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\obj\Debug\net10.0-windows\refint\SchematicEditor.dll
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\obj\Debug\net10.0-windows\SchematicEditor.pdb
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\obj\Debug\net10.0-windows\SchematicEditor.genruntimeconfig.cache
+C:\Users\User\Desktop\Тестовое задание\SchematicEditor\SchematicEditor\obj\Debug\net10.0-windows\ref\SchematicEditor.dll
